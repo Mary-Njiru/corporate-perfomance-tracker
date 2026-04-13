@@ -12,7 +12,7 @@ const EditBadge = () => (
     color: "#c0392b",
     cursor: "pointer",
   }}>
-    ✏️ Edit
+    ✏️
   </div>
 );
 

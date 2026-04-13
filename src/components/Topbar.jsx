@@ -67,7 +67,7 @@ export default function Topbar({ onExport, onImport }) {
   return (
     <header style={S.bar}>
       <div style={S.left}>
-        <span style={S.title}>Performance Tracker</span>
+        <span style={S.title}>Kalekye Performance Tracker</span>
         <span style={S.sub}>Corporate</span>
       </div>
       <div style={S.right}>

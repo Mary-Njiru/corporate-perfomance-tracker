@@ -67,7 +67,7 @@ export const SEED_TASKS = [
     impact: "Increased email-attributed revenue by 22% QoQ; list grew from 18k to 22k subscribers.",
     visibility: "VP",
     evidenceLink: "https://docs.example.com/q1-campaign",
-    feedback: '"The most organised campaign launch we have had — ahead of schedule and on budget." — Sarah Chen',
+    feedback: '"The most organised campaign launch we have had - ahead of schedule and on budget." - Sarah Chen',
     skills: ["Strategy", "Project Management", "Analytics"],
   },
   {
@@ -84,7 +84,7 @@ export const SEED_TASKS = [
     impact: "Eliminated 6 hrs/week of manual reporting; adopted by 4 teams within 30 days of launch.",
     visibility: "Director",
     evidenceLink: "https://looker.example.com/dashboards/42",
-    feedback: '"This changed how we run our Monday standups." — Mark Oduya',
+    feedback: '"This changed how we run our Monday standups." - Mark Oduya',
     skills: ["Analytics", "Communication", "Leadership"],
   },
   {
@@ -101,7 +101,7 @@ export const SEED_TASKS = [
     impact: "Generated 340 marketing-qualified leads; 18% converted to sales conversations.",
     visibility: "Exec/C-Suite",
     evidenceLink: "",
-    feedback: '"Our best lead-gen channel this half." — Priya Nair',
+    feedback: '"Our best lead-gen channel this half." - Priya Nair',
     skills: ["Communication", "Relationship Building", "Innovation"],
   },
   {

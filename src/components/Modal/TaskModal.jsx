@@ -212,7 +212,7 @@ export default function TaskModal({ task, onClose, onSave, onDelete }) {
           style={{ ...inputStyle, minHeight: 72, resize: "vertical", border: "1px solid #f5d78e", background: "#fffef8" }}
           value={form.impact}
           onChange={e => set("impact", e.target.value)}
-          placeholder='"Increased email revenue by 22% QoQ; list grew 18k → 22k"'
+          placeholder='"Increased email revenue by 22% QoQ; list grew 18k -> 22k"'
         />
 
         <label style={labelStyle}>Evidence Link (optional)</label>
@@ -220,7 +220,7 @@ export default function TaskModal({ task, onClose, onSave, onDelete }) {
           style={inputStyle}
           value={form.evidenceLink}
           onChange={e => set("evidenceLink", e.target.value)}
-          placeholder="https://…"
+          placeholder="https://..."
         />
 
         <label style={labelStyle}>Feedback Received (exact quotes + name)</label>
